@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>F1 Hub - 2026 Formula 1 World Championship</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏎️</text></svg>">
+</head>
+<body>
+  <!-- Loading Overlay -->
+  <div id="loading-overlay" class="loading-overlay">
+    <div class="loading-spinner"></div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="logo">F1 HUB</div>
+    <ul class="nav-links">
+      <li><a href="#standings">看板</a></li>
+      <li><a href="#drivers-tab">车手</a></li>
+      <li><a href="#constructors-tab">车队</a></li>
+      <li><a href="#news">新闻</a></li>
+    </ul>
+    <div class="season-badge">2026</div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1 class="hero-title">2026 <span>FORMULA 1</span> WORLD CHAMPIONSHIP</h1>
+    <p id="hero-subtitle" class="hero-subtitle">Loading season information...</p>
+    
+    <div class="countdown-container">
+      <div class="countdown-label">Next Race Countdown</div>
+      <div id="countdown" class="countdown">
+        <div class="countdown-item">
+          <div class="countdown-value skeleton">--</div>
+          <div class="countdown-unit">Days</div>
+        </div>
+        <div class="countdown-item">
+          <div class="countdown-value skeleton">--</div>
+          <div class="countdown-unit">Hours</div>
+        </div>
+        <div class="countdown-item">
+          <div class="countdown-value skeleton">--</div>
+          <div class="countdown-unit">Minutes</div>
+        </div>
+        <div class="countdown-item">
+          <div class="countdown-value skeleton">--</div>
+          <div class="countdown-unit">Seconds</div>
+        </div>
+      </div>
+      <p id="next-race-info" class="next-race-info">Loading next race...</p>
+    </div>
+  </section>
+
+  <!-- Standings Section -->
+  <section id="standings" class="section standings-section">
+    <h2 class="section-title">CHAMPIONSHIP STANDINGS</h2>
+    
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="drivers">Driver Standings</button>
+      <button class="tab-btn" data-tab="constructors">Constructor Standings</button>
+    </div>
+    
+    <div id="drivers-tab" class="tab-content active">
+      <div class="standings-table-container">
+        <table class="standings-table">
+          <thead>
+            <tr>
+              <th>Pos</th>
+              <th>Driver</th>
+              <th>Team</th>
+              <th>Points</th>
+            </tr>
+          </thead>
+          <tbody id="driver-standings-body">
+            <tr><td colspan="4" class="skeleton skeleton-text"></td></tr>
+            <tr><td colspan="4" class="skeleton skeleton-text"></td></tr>
+            <tr><td colspan="4" class="skeleton skeleton-text"></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    
+    <div id="constructors-tab" class="tab-content">
+      <div class="standings-table-container">
+        <table class="standings-table">
+          <thead>
+            <tr>
+              <th>Pos</th>
+              <th>Constructor</th>
+              <th>Points</th>
+            </tr>
+          </thead>
+          <tbody id="constructor-standings-body">
+            <tr><td colspan="3" class="skeleton skeleton-text"></td></tr>
+            <tr><td colspan="3" class="skeleton skeleton-text"></td></tr>
+            <tr><td colspan="3" class="skeleton skeleton-text"></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Schedule Section -->
+  <section id="schedule" class="section">
+    <h2 class="section-title">RACE CALENDAR</h2>
+    <div id="schedule-grid" class="schedule-grid">
+      <div class="race-card">
+        <div class="race-round skeleton skeleton-text"></div>
+        <div class="race-name skeleton skeleton-title"></div>
+        <div class="race-circuit skeleton skeleton-text"></div>
+        <div class="race-date skeleton skeleton-text"></div>
+      </div>
+      <div class="race-card">
+        <div class="race-round skeleton skeleton-text"></div>
+        <div class="race-name skeleton skeleton-title"></div>
+        <div class="race-circuit skeleton skeleton-text"></div>
+        <div class="race-date skeleton skeleton-text"></div>
+      </div>
+      <div class="race-card">
+        <div class="race-round skeleton skeleton-text"></div>
+        <div class="race-name skeleton skeleton-title"></div>
+        <div class="race-circuit skeleton skeleton-text"></div>
+        <div class="race-date skeleton skeleton-text"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Results Section -->
+  <section id="results" class="section results-section">
+    <h2 class="section-title">LATEST RACE RESULTS</h2>
+    
+    <div id="podium-container" class="podium-container">
+      <div class="podium-item podium-2">
+        <div class="podium-position skeleton">2</div>
+        <div class="podium-driver skeleton skeleton-text"></div>
+        <div class="podium-team skeleton skeleton-text"></div>
+      </div>
+      <div class="podium-item podium-1">
+        <div class="podium-position skeleton">1</div>
+        <div class="podium-driver skeleton skeleton-text"></div>
+        <div class="podium-team skeleton skeleton-text"></div>
+      </div>
+      <div class="podium-item podium-3">
+        <div class="podium-position skeleton">3</div>
+        <div class="podium-driver skeleton skeleton-text"></div>
+        <div class="podium-team skeleton skeleton-text"></div>
+      </div>
+    </div>
+    
+    <div id="fastest-lap" class="fastest-lap">
+      <span class="fastest-lap-label">Fastest Lap</span>
+      <span class="fastest-lap-driver skeleton skeleton-text">Loading...</span>
+      <span class="fastest-lap-time skeleton skeleton-text"></span>
+    </div>
+  </section>
+
+  <!-- News Section -->
+  <section id="news" class="section">
+    <h2 class="section-title">LATEST NEWS</h2>
+    <div id="news-grid" class="news-grid">
+      <!-- News cards will be dynamically loaded here -->
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p class="footer-text">
+      Powered by <a href="https://ergast.com/mrd/" target="_blank" rel="noopener">Ergast API</a> · 2026 Season · Data updates in real-time
+    </p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
